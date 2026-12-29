@@ -185,6 +185,16 @@
           </article>
 
           <article class="projet verre reveal">
+            <p class="tag">NLP · Team project, HESTIM</p>
+            <h3>VoiceMind AI, information extraction from call-centre calls</h3>
+            <p><strong>Problem.</strong> Call-centre conversations hold amounts, dates, products and promises that nobody has time to listen to, and no public French corpus of annotated customer calls exists.</p>
+            <p><strong>Built.</strong> My part of a team of 3: a 160-call annotated corpus with 6 consistency rules and a leak-free split by call, stratified by domain. Fine-tuned CamemBERT-NER (reused output head, weighted loss for rare types) and BARThez for summarization, evaluated an extractive question-answering model with a confidence threshold to abstain, and reviewed errors one by one.</p>
+            <p><strong>Result.</strong> Entity F1 from 0.70 to 0.89 on unseen calls (new PRODUCT type from 0 to 0.70), summary ROUGE-1 doubled from 0.26 to 0.53, and 0.88 F1 on 320 questions.</p>
+            <ul class="stack"><li>Hugging Face Transformers</li><li>CamemBERT</li><li>BARThez</li><li>PyTorch</li><li>Kaggle GPU</li></ul>
+            <p class="liens-projet"><a href="https://github.com/gatsoundoujuniior-netizen/voicemind-nlp-call-center" rel="noopener">View code</a></p>
+          </article>
+
+          <article class="projet verre reveal">
             <p class="tag">Data governance · Team project</p>
             <h3>Master data management for AI agents</h3>
             <p><strong>Problem.</strong> Official SEC sources describe the same companies with conflicting names and missing fields, and an AI agent would answer from any of them with the same confidence.</p>
@@ -306,7 +316,7 @@
           <div class="groupe verre reveal">
             <h3>AI and GenAI</h3>
             <ul class="cartes">
-              <li>Python</li><li>LLMs</li><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>Groq</li><li>Gemini</li><li>Whisper</li><li>sentence-transformers</li><li>Prompt engineering</li><li>PyTorch</li><li>scikit-learn</li>
+              <li>Python</li><li>LLMs</li><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>Groq</li><li>Gemini</li><li>Whisper</li><li>sentence-transformers</li><li>Hugging Face Transformers</li><li>Prompt engineering</li><li>PyTorch</li><li>scikit-learn</li>
             </ul>
           </div>
           <div class="groupe verre reveal">
